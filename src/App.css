@@ -992,8 +992,8 @@ textarea {
 
 .testimonial {
     margin: 0;
-    padding: 0 0 2em;
-    border-bottom: 1px solid var(--border-separator);
+    padding: 0;
+    border-bottom: none;
     font-size: 1.05em;
     line-height: 1.75;
 }
