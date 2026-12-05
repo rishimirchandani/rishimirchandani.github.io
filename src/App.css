@@ -973,28 +973,54 @@ textarea {
 }
 
 .teaching-philosophy {
-    max-width: 850px;
-    margin: 0 auto 4em;
+    max-width: 1050px;
+    margin: 0 auto 5em;
     font-size: var(--font-size-body-large);
     line-height: 1.7;
 }
 
-.teaching-philosophy ul {
-    padding-left: 1.4em;
+.philosophy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5em;
+}
+
+.philosophy-card {
+    padding: 1.5em 1.7em;
+    background: rgba(255, 255, 255, 0.48);
+    border-top: 2px solid rgba(0, 0, 0, 0.28);
+}
+
+.philosophy-card:last-child {
+    grid-column: 1 / -1;
+}
+
+.philosophy-card h3 {
+    margin: 0 0 0.8em;
+    padding: 0;
+    border: none;
+    font-size: 1.08em;
+    font-weight: 500;
+    letter-spacing: 0.035em;
+}
+
+.philosophy-card p {
     margin: 0;
 }
 
-.teaching-philosophy li {
-    padding-left: 0.3em;
-    margin-bottom: 1.4em;
-}
+@media screen and (max-width: 720px) {
+    .philosophy-grid {
+        grid-template-columns: 1fr;
+        gap: 1em;
+    }
 
-.teaching-philosophy li:last-child {
-    margin-bottom: 0;
-}
+    .philosophy-card:last-child {
+        grid-column: auto;
+    }
 
-.teaching-philosophy strong {
-    font-weight: 600;
+    .philosophy-card {
+        padding: 1.2em;
+    }
 }
 
 .testimonial-group {
