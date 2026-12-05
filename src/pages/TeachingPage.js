@@ -6,7 +6,7 @@ const testimonials = [
         group: 'Parents',
         quotes: [
             {
-                name: 'Vera',
+                name: 'Vera P.',
                 text: `When I say that I feel extremely honored to recommend Rishi as a piano teacher, I mean every word. Anyone, regardless of age or level of experience, would be incredibly fortunate to have him as a teacher and mentor.
 
 My daughter and I first met Rishi when he filled in for her regular piano teacher one day. After that lesson, we immediately switched to him and continued studying with him for several years until he was relocated to London. Without a doubt, Rishi is the finest piano teacher we have ever had the privilege of knowing. We feel incredibly grateful for having crossed paths with him—not only as an extraordinary musician but also as an exceptional human being.
@@ -18,7 +18,7 @@ But beyond his remarkable musical talent and teaching abilities, what makes Rish
 We are profoundly appreciative of having had someone like Rishi as a teacher and role model. I recommend him wholeheartedly to anyone seeking not only an accomplished and professional piano instructor but also a dedicated mentor who genuinely cares about his students and brings his very best to every lesson. Anyone fortunate enough to learn from him will gain so much more than musical skills.`
             },
             {
-                name: 'Yong',
+                name: 'Yong C.',
                 text: `Rishi taught piano to my two kids here in NYC for years. To this day, we still wish he would come back to NY to teach.
 
 Not only is Rishi an exceptional piano teacher, he is an inspiration and really gets to know the students, and families, on a personal level. His teaching style naturally, somehow, connected all his private students so they could learn from each other. It felt so close and intimate; we just really miss all that.`
@@ -29,11 +29,11 @@ Not only is Rishi an exceptional piano teacher, he is an inspiration and really 
         group: 'Students',
         quotes: [
             {
-                name: 'Laia',
+                name: 'Laia V.',
                 text: `I had the pleasure of learning from Rishi for several years. He completely changed the course of my music education. Beyond being a fantastic musician, he adapted to my needs as a student in order to let me grow. He also knew exactly when to challenge me. His passion as a teacher is amazing to experience, and I would recommend him every single time.`
             },
             {
-                name: 'Stephen',
+                name: 'Stephen B.',
                 text: `Rishi is an incredible pianist with an insightful musical approach. Coupled with real critical thinking and a superb technical faculty, he possess a truly thoughtful sensitivity to the needs of the student, which makes him a great teacher - from ironing out those tricky technical passages within pieces to helping you discover and grasp big picture musical phrases you didn’t even know were there. I would highly recommend Rishi as a piano tutor.`
             }
         ]
