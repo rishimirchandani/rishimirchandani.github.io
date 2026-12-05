@@ -77,7 +77,7 @@ function Teaching() {
                     </article>
                     <article className="philosophy-card">
                         <h3>Integration of Technology</h3>
-                        <p>I use age-appropriate apps and websites such as <a href="https://apps.apple.com/gb/app/staffwars-grandstaff/id6749398944" target="_blank" rel="noopener noreferrer">Staff Wars - Grand Staff</a>, <a href="https://www.musictheory.net/products/tenuto" target="_blank" rel="noopener noreferrer">Tenuto</a>, and <a href="https://sproutbeat.com/" target="_blank" rel="noopener noreferrer">SproutBeat</a> to gamify learning, solidify theory skills, and create opportunities for students to engage with music even when they are not at the piano.</p>
+                        <p>I use age-appropriate apps and websites such as <a href="https://apps.apple.com/gb/app/staffwars-grandstaff/id6749398944" target="_blank" rel="noopener noreferrer">Staff Wars</a>, <a href="https://www.musictheory.net/products/tenuto" target="_blank" rel="noopener noreferrer">Tenuto</a>, and <a href="https://sproutbeat.com/" target="_blank" rel="noopener noreferrer">SproutBeat</a> to gamify learning, solidify theory skills, and create opportunities for students to engage with music even when they are not at the piano.</p>
                     </article>
                     <article className="philosophy-card">
                         <h3>Technical Approach</h3>
