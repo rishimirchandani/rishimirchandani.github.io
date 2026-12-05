@@ -60,7 +60,7 @@ function Teaching() {
         <div className="Section Teaching">
             <div className="teaching-intro">
                 <p>
-                    Rishi is on the piano faculty at <a href="https://www.charterhouse.org.uk/" target="_blank" rel="noopener noreferrer">Charterhouse</a> and offers one-to-one private lessons in the Hammersmith and Barnes area. He has experience teaching students from beginner to pre-professional levels, with ages ranging from 5 to 70+. His private students have a 100% success rate of achieving Merit or Distinction on ABRSM exams. His students have also been invited to play at Carnegie Hall, New York, and the Centre for Fine Arts, Brussels following competition successes.
+                    Rishi is on the piano faculty at <a href="https://www.charterhouse.org.uk/" target="_blank" rel="noopener noreferrer">Charterhouse</a> and offers one-to-one private lessons in the Hammersmith and Barnes area in London. He has experience teaching students from beginner to pre-professional levels, with ages ranging from 5 to 70+. His private students have a 100% success rate of achieving Merit or Distinction on ABRSM exams. His students have also been invited to play at Carnegie Hall, New York, and the Centre for Fine Arts, Brussels following competition successes.
                 </p>
                 <p>
                     Rishi has taught masterclasses as a guest artist at the Carnegie Mellon Preparatory School of Music. He also previously served as a Teaching Artist at <a href="https://www.midoriandfriends.org/" target="_blank" rel="noopener noreferrer">Midori &amp; Friends</a> and as a Teaching Fellow at the <a href="https://www.newschool.edu/mannes/" target="_blank" rel="noopener noreferrer">Mannes School of Music</a>.
