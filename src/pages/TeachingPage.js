@@ -91,7 +91,7 @@ function Teaching() {
                     </article>
                     <article className="philosophy-card">
                         <h3>Community</h3>
-                        <p>Research shows that learning as a social endeavour is highly effective. Therefore, Rishi believes that friendship and camaraderie among his students are essential to their progress. When possible, he tries to pair students in duets and conducts group classes two or three times each term. Students are also highly encouraged to participate in end-of-term recitals.</p>
+                        <p>Research shows that learning as a social endeavour is highly effective. Therefore, Rishi believes that friendship and camaraderie among his students are essential to their progress. When possible, he tries to pair students in duets and conducts group classes two or three times each term. Rishi organises recitals at the end of each term and encourages every student to participate.</p>
                     </article>
                 </div>
             </div>
