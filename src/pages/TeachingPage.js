@@ -149,6 +149,18 @@ function TeachingPage() {
             url: 'https://rishimirchandani.com/',
             description,
             knowsAbout: ['Piano teaching', 'Classical piano', 'Piano performance'],
+            makesOffer: {
+                '@type': 'Offer',
+                itemOffered: {
+                    '@type': 'Service',
+                    name: 'Private piano lessons',
+                    serviceType: 'Piano tuition',
+                    areaServed: [
+                        { '@type': 'Place', name: 'Hammersmith, London' },
+                        { '@type': 'Place', name: 'Barnes, London' },
+                    ],
+                },
+            },
         };
         let schemaScript = document.getElementById('teaching-page-structured-data');
         if (!schemaScript) {
