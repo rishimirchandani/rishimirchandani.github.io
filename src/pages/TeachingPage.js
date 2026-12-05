@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import Wide from '../components/Wide';
 
 const testimonials = [
@@ -60,7 +60,7 @@ function Teaching() {
         <div className="Section Teaching">
             <div className="teaching-intro">
                 <p>
-                    Rishi is on the piano faculty at <a href="https://www.charterhouse.org.uk/" target="_blank" rel="noopener noreferrer">Charterhouse</a> and offers one-to-one private lessons in the Hammersmith and Barnes area in London. He has experience teaching students from beginner to pre-professional levels, with ages ranging from 5 to 70+. His private students have a 100% success rate of achieving Merit or Distinction on ABRSM exams. His students have also been invited to play at Carnegie Hall, New York, and the Centre for Fine Arts, Brussels following competition successes.
+                    Rishi Mirchandani is on the piano faculty at <a href="https://www.charterhouse.org.uk/" target="_blank" rel="noopener noreferrer">Charterhouse</a> and offers one-to-one private lessons in the Hammersmith and Barnes area in London. He has experience teaching students from beginner to pre-professional levels, with ages ranging from 5 to 70+. His private students have a 100% success rate of achieving Merit or Distinction on ABRSM exams. His students have also been invited to play at Carnegie Hall, New York, and the Centre for Fine Arts, Brussels following competition successes.
                 </p>
                 <p>
                     Rishi has taught masterclasses as a guest artist at the Carnegie Mellon Preparatory School of Music. He also previously served as a Teaching Artist at <a href="https://www.midoriandfriends.org/" target="_blank" rel="noopener noreferrer">Midori &amp; Friends</a> and as a Teaching Fellow at the <a href="https://www.newschool.edu/mannes/" target="_blank" rel="noopener noreferrer">Mannes School of Music</a>.
@@ -119,6 +119,47 @@ function Teaching() {
 }
 
 function TeachingPage() {
+    useEffect(() => {
+        const pageTitle = 'Piano Teacher in Hammersmith & Barnes, London | Rishi Mirchandani';
+        const description = 'Private piano lessons in Hammersmith and Barnes, London, with international concert pianist Rishi Mirchandani. Individual tuition for children and adults, from beginners to advanced students.';
+
+        document.title = pageTitle;
+
+        let metaDescription = document.querySelector('meta[name="description"]');
+        if (!metaDescription) {
+            metaDescription = document.createElement('meta');
+            metaDescription.setAttribute('name', 'description');
+            document.head.appendChild(metaDescription);
+        }
+        metaDescription.setAttribute('content', description);
+
+        let canonical = document.querySelector('link[rel="canonical"]');
+        if (!canonical) {
+            canonical = document.createElement('link');
+            canonical.setAttribute('rel', 'canonical');
+            document.head.appendChild(canonical);
+        }
+        canonical.setAttribute('href', 'https://rishimirchandani.com/teaching');
+
+        const structuredData = {
+            '@context': 'https://schema.org',
+            '@type': 'Person',
+            name: 'Rishi Mirchandani',
+            jobTitle: 'Concert Pianist and Piano Teacher',
+            url: 'https://rishimirchandani.com/',
+            description,
+            knowsAbout: ['Piano teaching', 'Classical piano', 'Piano performance'],
+        };
+        let schemaScript = document.getElementById('teaching-page-structured-data');
+        if (!schemaScript) {
+            schemaScript = document.createElement('script');
+            schemaScript.id = 'teaching-page-structured-data';
+            schemaScript.type = 'application/ld+json';
+            document.head.appendChild(schemaScript);
+        }
+        schemaScript.textContent = JSON.stringify(structuredData);
+    }, []);
+
     return (
         <div className="TeachingPage">
             <Wide src="/Laia%20lesson%20photo.png" title="Teaching" offset={30} />
