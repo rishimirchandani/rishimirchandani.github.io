@@ -93,6 +93,10 @@ function Teaching() {
                         <h3>Community</h3>
                         <p>Research shows that learning as a social endeavour is highly effective. Therefore, Rishi believes that friendship and camaraderie among his students are essential to their progress. When possible, he tries to pair students in duets and conducts group classes two or three times each term. Rishi organises recitals at the end of each term and encourages every student to participate.</p>
                     </article>
+                    <article className="philosophy-card">
+                        <h3>Bespoke Curriculum</h3>
+                        <p>Recognising that there is no one-size-fits-all approach to learning the piano, Rishi devises an individually tailored curriculum for each student based on their particular needs and goals. He draws on a vast knowledge of various methodologies and repertoire to determine the best fit for each student.</p>
+                    </article>
                 </div>
             </div>
 
