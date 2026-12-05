@@ -58,22 +58,10 @@ function Teaching() {
         <div className="Section Teaching">
             <div className="teaching-intro">
                 <p>
-                    My approach to teaching is centred on helping each student become an
-                    active, curious, and independent musician. Lessons are shaped around
-                    the individual: their interests, strengths, and goals. Through
-                    thoughtful questions, exploration, and practical work at the piano,
-                    I aim to develop not only technique and musical understanding, but
-                    the confidence to approach new music independently.
+                    Rishi Mirchandani is on the piano faculty at <a href="https://www.charterhouse.org.uk/" target="_blank" rel="noopener noreferrer">Charterhouse</a> and offers one-to-one private lessons in the Hammersmith and Barnes area. He has experience teaching students of all levels, with ages ranging from 5 to 70+. His private students have a 100% success rate of achieving Merit or Distinction on ABRSM exams. His students have also been invited to play at Carnegie Hall, New York, and the Centre for Fine Arts, Brussels following competition successes.
                 </p>
                 <p>
-                    I teach students of all ages and levels, from those discovering the
-                    piano for the first time to advanced pianists preparing for
-                    performances, auditions, and examinations. I am on the piano faculty
-                    at Charterhouse School, and have previously taught at the Mannes
-                    School of Music and worked as a Teaching Artist for Midori &amp; Friends.
-                </p>
-                <p>
-                    For private lesson enquiries, please <a href="/contact">get in touch</a>.
+                    Rishi has taught masterclasses as a guest artist at the Carnegie Mellon Preparatory School of Music. He also previously served as a Teaching Artist at <a href="https://www.midoriandfriends.org/" target="_blank" rel="noopener noreferrer">Midori &amp; Friends</a> and as a Teaching Fellow at the Mannes School of Music.
                 </p>
             </div>
 
