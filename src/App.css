@@ -972,6 +972,31 @@ textarea {
     margin: 0 auto;
 }
 
+.teaching-philosophy {
+    max-width: 850px;
+    margin: 0 auto 4em;
+    font-size: var(--font-size-body-large);
+    line-height: 1.7;
+}
+
+.teaching-philosophy ul {
+    padding-left: 1.4em;
+    margin: 0;
+}
+
+.teaching-philosophy li {
+    padding-left: 0.3em;
+    margin-bottom: 1.4em;
+}
+
+.teaching-philosophy li:last-child {
+    margin-bottom: 0;
+}
+
+.teaching-philosophy strong {
+    font-weight: 600;
+}
+
 .testimonial-group {
     margin: 0 auto 4em;
     max-width: 900px;
