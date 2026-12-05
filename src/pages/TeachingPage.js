@@ -61,32 +61,37 @@ function Teaching() {
                     I am on the piano faculty at <a href="https://www.charterhouse.org.uk/" target="_blank" rel="noopener noreferrer">Charterhouse</a> and offer one-to-one private lessons in the Hammersmith and Barnes area. I have experience teaching students of all levels, with ages ranging from 5 to 70+. My private students have a 100% success rate of achieving Merit or Distinction on ABRSM exams. My students have also been invited to play at Carnegie Hall, New York, and the Centre for Fine Arts, Brussels following competition successes.
                 </p>
                 <p>
-                    I have taught masterclasses as a guest artist at the Carnegie Mellon Preparatory School of Music. I also previously served as a Teaching Artist at <a href="https://www.midoriandfriends.org/" target="_blank" rel="noopener noreferrer">Midori &amp; Friends</a> and as a Teaching Fellow at the Mannes School of Music.
+                    I have taught masterclasses as a guest artist at the Carnegie Mellon Preparatory School of Music. I also previously served as a Teaching Artist at <a href="https://www.midoriandfriends.org/" target="_blank" rel="noopener noreferrer">Midori &amp; Friends</a> and as a Teaching Fellow at the <a href="https://www.newschool.edu/mannes/" target="_blank" rel="noopener noreferrer">Mannes School of Music</a>.
                 </p>
                 <p>
-                    Anyone interested in joining the studio may schedule an interview at no charge by emailing <a href="mailto:hello@rishimirchandani.com">hello@rishimirchandani.com</a>.
+                    Anyone interested in taking private lessons may schedule an interview at no charge by emailing <a href="mailto:hello@rishimirchandani.com">hello@rishimirchandani.com</a>.
                 </p>
             </div>
 
             <div className="teaching-philosophy">
                 <h2>Teaching Philosophy</h2>
-                <ul>
-                    <li>
-                        <strong>Experiential Learning:</strong> My approach as a teacher is deeply informed by David A. Kolb’s Experiential Learning Theory. I believe it is critical for students to be actively engaged in the learning process as opposed to passively receiving new information. Wherever possible, I avoid “spoonfeeding” directions to students in lessons. Instead, I ask questions, play games, initiate guided improvisation, and create other activities to enable my students to experience, explore, and discover. Ultimately, my goal is to equip students with musical skills and insights that they can apply independently to new pieces for the rest of their lives.
-                    </li>
-                    <li>
-                        <strong>Technical Approach:</strong> When it comes to technique, I help my students understand the correlation between physical gestures and expression, since every technical habit is heard by the listener as a musical decision. For students who need foundational work on technique, I share the ideas of Claudio Arrau and Menahem Pressler (who are both a part of my pedagogical lineage) about ergonomic and musically thoughtful use of the fingers, wrists, and arms.
-                    </li>
-                    <li>
-                        <strong>Integration of Technology:</strong> I use age-appropriate apps and websites such as <a href="https://apps.apple.com/gb/app/staffwars-grandstaff/id6749398944" target="_blank" rel="noopener noreferrer">Staff Wars - Grand Staff</a>, <a href="https://www.musictheory.net/products/tenuto" target="_blank" rel="noopener noreferrer">Tenuto</a>, and <a href="https://sproutbeat.com/" target="_blank" rel="noopener noreferrer">SproutBeat</a> to gamify learning, solidify theory skills, and create opportunities for students to engage with music even when they are not at the piano.
-                    </li>
-                    <li>
-                        <strong>Positive Learning Environment:</strong> I have high expectations for my students, but I firmly believe that the greatest source of motivation for practicing exists within the students themselves. Excessive pressure from a parent or teacher, or the promise of extrinsic prizes for good work, will not lead to long-lasting motivation or a genuinely satisfying learning process. I try to activate each student’s intrinsic motivation with listening assignments and a joyful, non-threatening atmosphere within the lesson.
-                    </li>
-                    <li>
-                        <strong>Community:</strong> Research shows that learning as a social endeavour is highly effective. Therefore, I believe that friendship and camaraderie among my students is essential to their progress. When possible, I try to pair students in duets, and I conduct group classes two or three times each term. Students are also highly encouraged to participate in end-of-term recitals.
-                    </li>
-                </ul>
+                <div className="philosophy-grid">
+                    <article className="philosophy-card">
+                        <h3>Experiential Learning</h3>
+                        <p>My approach as a teacher is deeply informed by David A. Kolb’s Experiential Learning Theory. I believe it is critical for students to be actively engaged in the learning process as opposed to passively receiving new information. Wherever possible, I avoid “spoonfeeding” directions to students in lessons. Instead, I ask questions, play games, initiate guided improvisation, and create other activities to enable my students to experience, explore, and discover. Ultimately, my goal is to equip students with musical skills and insights that they can apply independently to new pieces for the rest of their lives.</p>
+                    </article>
+                    <article className="philosophy-card">
+                        <h3>Technical Approach</h3>
+                        <p>When it comes to technique, I help my students understand the correlation between physical gestures and expression, since every technical habit is heard by the listener as a musical decision. For students who need foundational work on technique, I share the ideas of Claudio Arrau and Menahem Pressler (who are both a part of my pedagogical lineage) about ergonomic and musically thoughtful use of the fingers, wrists, and arms.</p>
+                    </article>
+                    <article className="philosophy-card">
+                        <h3>Integration of Technology</h3>
+                        <p>I use age-appropriate apps and websites such as <a href="https://apps.apple.com/gb/app/staffwars-grandstaff/id6749398944" target="_blank" rel="noopener noreferrer">Staff Wars - Grand Staff</a>, <a href="https://www.musictheory.net/products/tenuto" target="_blank" rel="noopener noreferrer">Tenuto</a>, and <a href="https://sproutbeat.com/" target="_blank" rel="noopener noreferrer">SproutBeat</a> to gamify learning, solidify theory skills, and create opportunities for students to engage with music even when they are not at the piano.</p>
+                    </article>
+                    <article className="philosophy-card">
+                        <h3>Positive Learning Environment</h3>
+                        <p>I have high expectations for my students, but I firmly believe that the greatest source of motivation for practicing exists within the students themselves. Excessive pressure from a parent or teacher, or the promise of extrinsic prizes for good work, will not lead to long-lasting motivation or a genuinely satisfying learning process. I try to activate each student’s intrinsic motivation with listening assignments and a joyful, non-threatening atmosphere within the lesson.</p>
+                    </article>
+                    <article className="philosophy-card">
+                        <h3>Community</h3>
+                        <p>Research shows that learning as a social endeavour is highly effective. Therefore, I believe that friendship and camaraderie among my students is essential to their progress. When possible, I try to pair students in duets, and I conduct group classes two or three times each term. Students are also highly encouraged to participate in end-of-term recitals.</p>
+                    </article>
+                </div>
             </div>
 
             <div className="teaching-testimonials">
