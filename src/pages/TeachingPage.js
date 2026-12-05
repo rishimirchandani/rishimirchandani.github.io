@@ -47,7 +47,7 @@ Not only is Rishi an exceptional piano teacher, he is an inspiration and really 
             },
             {
                 name: 'Sophiko Simsive',
-                text: `Having known Rishi Mirchandani for 8 years, I can attest that he is an experienced, knowledgeable, and effective teacher. He has wide experience as a performer and is well-liked among his peers in the musical community. He cares deeply about his students and gives them the kindest support and guidance. Lucky whoever gets to study with him!`
+                text: `Having known Rishi Mirchandani since 2017, I can attest that he is an experienced, knowledgeable, and effective teacher. He has wide experience as a performer and is well-liked among his peers in the musical community. He cares deeply about his students and gives them the kindest support and guidance. Lucky whoever gets to study with him!`
             }
         ]
     }
