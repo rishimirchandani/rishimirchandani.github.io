@@ -8,6 +8,7 @@ import AboutPage from './pages/AboutPage';
 import ConcertsPage from './pages/ConcertsPage';
 import MediaPage from './pages/MediaPage';
 import ContactPage from './pages/ContactPage';
+import TeachingPage from './pages/TeachingPage';
 import { Mixpanel } from './Mixpanel';
 import './App.css';
 
@@ -37,6 +38,10 @@ function AppContent() {
         <Route path="/contact" component={() => {
           Mixpanel.track('contact');
           return <ContactPage />;
+        }} />
+        <Route path="/teaching" component={() => {
+          Mixpanel.track('teaching');
+          return <TeachingPage />;
         }} />
       </Switch>
       <Footer />

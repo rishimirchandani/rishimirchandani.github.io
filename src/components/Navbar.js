@@ -6,6 +6,7 @@ const navItems = [
     { path: "/bio", label: "bio" },
     { path: "/concerts", label: "concerts" },
     { path: "/media", label: "media" },
+    { path: "/teaching", label: "teaching" },
     { path: "/contact", label: "contact" }
 ];
 
