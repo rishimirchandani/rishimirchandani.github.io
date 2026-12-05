@@ -58,11 +58,35 @@ function Teaching() {
         <div className="Section Teaching">
             <div className="teaching-intro">
                 <p>
-                    Rishi Mirchandani is on the piano faculty at <a href="https://www.charterhouse.org.uk/" target="_blank" rel="noopener noreferrer">Charterhouse</a> and offers one-to-one private lessons in the Hammersmith and Barnes area. He has experience teaching students of all levels, with ages ranging from 5 to 70+. His private students have a 100% success rate of achieving Merit or Distinction on ABRSM exams. His students have also been invited to play at Carnegie Hall, New York, and the Centre for Fine Arts, Brussels following competition successes.
+                    I am on the piano faculty at <a href="https://www.charterhouse.org.uk/" target="_blank" rel="noopener noreferrer">Charterhouse</a> and offer one-to-one private lessons in the Hammersmith and Barnes area. I have experience teaching students of all levels, with ages ranging from 5 to 70+. My private students have a 100% success rate of achieving Merit or Distinction on ABRSM exams. My students have also been invited to play at Carnegie Hall, New York, and the Centre for Fine Arts, Brussels following competition successes.
                 </p>
                 <p>
-                    Rishi has taught masterclasses as a guest artist at the Carnegie Mellon Preparatory School of Music. He also previously served as a Teaching Artist at <a href="https://www.midoriandfriends.org/" target="_blank" rel="noopener noreferrer">Midori &amp; Friends</a> and as a Teaching Fellow at the Mannes School of Music.
+                    I have taught masterclasses as a guest artist at the Carnegie Mellon Preparatory School of Music. I also previously served as a Teaching Artist at <a href="https://www.midoriandfriends.org/" target="_blank" rel="noopener noreferrer">Midori &amp; Friends</a> and as a Teaching Fellow at the Mannes School of Music.
                 </p>
+                <p>
+                    There is an interview for all new students before lessons begin. Anyone interested in joining the studio may schedule an interview at no charge by <a href="mailto:hello@rishimirchandani.com">emailing hello@rishimirchandani.com</a>.
+                </p>
+            </div>
+
+            <div className="teaching-philosophy">
+                <h2>Teaching Philosophy</h2>
+                <ul>
+                    <li>
+                        <strong>Experiential Learning:</strong> My approach as a teacher is deeply informed by David A. Kolb’s Experiential Learning Theory. I believe it is critical for students to be actively engaged in the learning process as opposed to passively receiving new information. Wherever possible, I avoid “spoonfeeding” directions to students in lessons. Instead, I ask questions, play games, initiate guided improvisation, and create other activities to enable my students to experience, explore, and discover. Ultimately, my goal is to equip students with musical skills and insights that they can apply independently to new pieces for the rest of their lives.
+                    </li>
+                    <li>
+                        <strong>Technical Approach:</strong> When it comes to technique, I help my students understand the correlation between physical gestures and expression, since every technical habit is heard by the listener as a musical decision. For students who need foundational work on technique, I share the ideas of Claudio Arrau and Menahem Pressler (who are both a part of my pedagogical lineage) about ergonomic and musically thoughtful use of the fingers, wrists, and arms.
+                    </li>
+                    <li>
+                        <strong>Integration of Technology:</strong> I use age-appropriate apps and websites such as <a href="https://apps.apple.com/gb/app/staffwars/id810405576" target="_blank" rel="noopener noreferrer">Staff Wars</a>, <a href="https://www.musictheory.net/products/tenuto" target="_blank" rel="noopener noreferrer">Tenuto</a>, and <a href="https://sproutbeat.com/" target="_blank" rel="noopener noreferrer">SproutBeat</a> to gamify learning, solidify theory skills, and create opportunities for students to engage with music even when they are not at the piano.
+                    </li>
+                    <li>
+                        <strong>Positive Learning Environment:</strong> I have high expectations for my students, but I firmly believe that the greatest source of motivation for practicing exists within the students themselves. Excessive pressure from a parent or teacher, or the promise of extrinsic prizes for good work, will not lead to long-lasting motivation or a genuinely satisfying learning process. I try to activate each student’s intrinsic motivation with listening assignments and a joyful, non-threatening atmosphere within the lesson.
+                    </li>
+                    <li>
+                        <strong>Community:</strong> Research shows that learning as a social endeavour is highly effective. Therefore, I believe that friendship and camaraderie among my students is essential to their progress. When possible, I try to pair students in duets, and I conduct group classes two or three times each term. Students are also highly encouraged to participate in end-of-term recitals.
+                    </li>
+                </ul>
             </div>
 
             <div className="teaching-testimonials">
