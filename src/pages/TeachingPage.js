@@ -73,7 +73,7 @@ function Teaching() {
                 <div className="philosophy-grid">
                     <article className="philosophy-card">
                         <h3>Experiential Learning</h3>
-                        <p>Rishi’s approach as a teacher is deeply informed by David A. Kolb’s Experiential Learning Theory. He believes it is critical for students to be actively engaged in the learning process as opposed to passively receiving new information. Wherever possible, He avoids “spoonfeeding” directions to students in lessons. Instead, he asks questions, plays games, initiates guided improvisation, and creates other activities to enable his students to experience, explore, and discover. Ultimately, his goal is to equip students with musical skills and insights that they can apply independently to new pieces for the rest of their lives.</p>
+                        <p>Rishi’s approach as a teacher is deeply informed by David A. Kolb’s Experiential Learning Theory. He believes it is critical for students to be actively engaged in the learning process as opposed to passively receiving new information. Wherever possible, he avoids “spoonfeeding” directions to students in lessons. Instead, he asks questions, plays games, initiates guided improvisation, and creates other activities to enable his students to experience, explore, and discover.</p>
                     </article>
                     <article className="philosophy-card">
                         <h3>Positive Learning Environment</h3>
