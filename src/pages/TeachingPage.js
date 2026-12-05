@@ -76,16 +76,16 @@ function Teaching() {
                         <p>My approach as a teacher is deeply informed by David A. Kolb’s Experiential Learning Theory. I believe it is critical for students to be actively engaged in the learning process as opposed to passively receiving new information. Wherever possible, I avoid “spoonfeeding” directions to students in lessons. Instead, I ask questions, play games, initiate guided improvisation, and create other activities to enable my students to experience, explore, and discover. Ultimately, my goal is to equip students with musical skills and insights that they can apply independently to new pieces for the rest of their lives.</p>
                     </article>
                     <article className="philosophy-card">
-                        <h3>Integration of Technology</h3>
-                        <p>I use age-appropriate apps and websites such as <a href="https://apps.apple.com/gb/app/staffwars-grandstaff/id6749398944" target="_blank" rel="noopener noreferrer">Staff Wars</a>, <a href="https://www.musictheory.net/products/tenuto" target="_blank" rel="noopener noreferrer">Tenuto</a>, and <a href="https://sproutbeat.com/" target="_blank" rel="noopener noreferrer">SproutBeat</a> to gamify learning, solidify theory skills, and create opportunities for students to engage with music even when they are not at the piano.</p>
+                        <h3>Positive Learning Environment</h3>
+                        <p>I have high expectations for my students, but I firmly believe that the greatest source of motivation for practicing exists within the students themselves. Excessive pressure from a parent or teacher, or the promise of extrinsic prizes for good work, will not lead to long-lasting motivation or a genuinely satisfying learning process. I try to activate each student’s intrinsic motivation with listening assignments and a joyful, non-threatening atmosphere within the lesson.</p>
                     </article>
                     <article className="philosophy-card">
                         <h3>Technical Approach</h3>
                         <p>I help my students understand the correlation between physical gestures and expression, since every technical habit is heard by the listener as a musical decision. For students who need foundational work on technique, I share the ideas of Claudio Arrau and Menahem Pressler (who are both a part of my pedagogical lineage) about ergonomic and musically thoughtful use of the fingers, wrists, and arms.</p>
                     </article>
                     <article className="philosophy-card">
-                        <h3>Positive Learning Environment</h3>
-                        <p>I have high expectations for my students, but I firmly believe that the greatest source of motivation for practicing exists within the students themselves. Excessive pressure from a parent or teacher, or the promise of extrinsic prizes for good work, will not lead to long-lasting motivation or a genuinely satisfying learning process. I try to activate each student’s intrinsic motivation with listening assignments and a joyful, non-threatening atmosphere within the lesson.</p>
+                        <h3>Integration of Technology</h3>
+                        <p>I use age-appropriate apps and websites such as <a href="https://apps.apple.com/gb/app/staffwars-grandstaff/id6749398944" target="_blank" rel="noopener noreferrer">Staff Wars</a>, <a href="https://www.musictheory.net/products/tenuto" target="_blank" rel="noopener noreferrer">Tenuto</a>, and <a href="https://sproutbeat.com/" target="_blank" rel="noopener noreferrer">SproutBeat</a> to gamify learning, solidify theory skills, and create opportunities for students to engage with music even when they are not at the piano.</p>
                     </article>
                     <article className="philosophy-card">
                         <h3>Community</h3>
