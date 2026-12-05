@@ -85,7 +85,7 @@ function Teaching() {
                         <div className="testimonial-list">
                             {section.quotes.map((quote) => (
                                 <blockquote className="testimonial" key={quote.name}>
-                                    {quote.text.split('\\n\\n').map((paragraph, index) => (
+                                    {quote.text.split('\n\n').map((paragraph, index) => (
                                         <p key={index}>{paragraph}</p>
                                     ))}
                                     <footer>{quote.name}</footer>
