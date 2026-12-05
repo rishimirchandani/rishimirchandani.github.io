@@ -19,9 +19,9 @@ We are profoundly appreciative of having had someone like Rishi as a teacher and
             },
             {
                 name: 'Yong',
-                text: `Rishi taught piano to my two kids here in NYC for years. To this date we still wish he come back to NY to teach.
+                text: `Rishi taught piano to my two kids here in NYC for years. To this day, we still wish he would come back to NY to teach.
 
-Not only is Rishi an exceptional piano teacher, he is an inspiration and really gets to know the students, and families, on a personal level. His teaching style naturally, somehow connected all his private students so they can learn from each other and it felt so close and intimate, we just really miss all that.`
+Not only is Rishi an exceptional piano teacher, he is an inspiration and really gets to know the students, and families, on a personal level. His teaching style naturally, somehow, connected all his private students so they could learn from each other. It felt so close and intimate; we just really miss all that.`
             }
         ]
     },
@@ -42,11 +42,11 @@ Not only is Rishi an exceptional piano teacher, he is an inspiration and really 
         group: 'Colleagues',
         quotes: [
             {
-                name: 'Kelsey',
+                name: 'Kelsey Ma',
                 text: `I've had the pleasure of knowing and teaching alongside Rishi, and I can confidently say that he is a talented, thoughtful, and deeply caring teacher. He has a remarkable ability to share the joy of music in a way that both inspires and motivates, and I've seen firsthand how his students grow not only as musicians, but as individuals. There are many piano teachers out there—but Rishi is truly a special one.`
             },
             {
-                name: 'Sophiko',
+                name: 'Sophiko Simsive',
                 text: `Having known Rishi Mirchandani for 8 years, I can attest that he is an experienced, knowledgeable, and effective teacher. He has wide experience as a performer and is well-liked among his peers in the musical community. He cares deeply about his students and gives them the kindest support and guidance. Lucky whoever gets to study with him!`
             }
         ]
@@ -85,7 +85,7 @@ function Teaching() {
                         <div className="testimonial-list">
                             {section.quotes.map((quote) => (
                                 <blockquote className="testimonial" key={quote.name}>
-                                    {quote.text.split('\n\n').map((paragraph, index) => (
+                                    {quote.text.split('\\n\\n').map((paragraph, index) => (
                                         <p key={index}>{paragraph}</p>
                                     ))}
                                     <footer>{quote.name}</footer>
