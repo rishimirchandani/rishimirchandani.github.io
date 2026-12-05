@@ -991,10 +991,6 @@ textarea {
     border-top: 2px solid rgba(0, 0, 0, 0.28);
 }
 
-.philosophy-card:last-child {
-    grid-column: 1 / -1;
-}
-
 .philosophy-card h3 {
     margin: 0 0 0.8em;
     padding: 0;
