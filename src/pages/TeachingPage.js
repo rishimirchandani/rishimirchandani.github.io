@@ -21,7 +21,9 @@ We are profoundly appreciative of having had someone like Rishi as a teacher and
                 name: 'Yong C.',
                 text: `Rishi taught piano to my two kids here in NYC for years. To this day, we still wish he would come back to NY to teach.
 
-Not only is Rishi an exceptional piano teacher, he is an inspiration and really gets to know the students, and families, on a personal level. His teaching style naturally, somehow, connected all his private students so they could learn from each other. It felt so close and intimate; we just really miss all that.`
+Not only is Rishi an exceptional piano teacher, he is an inspiration and really gets to know the students, and families, on a personal level. His teaching style naturally, somehow, connected all his private students so they could learn from each other. It felt so close and intimate; we just really miss all that.
+
+With much love from NYC.`
             }
         ]
     },
