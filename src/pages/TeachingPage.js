@@ -64,7 +64,7 @@ function Teaching() {
                     I have taught masterclasses as a guest artist at the Carnegie Mellon Preparatory School of Music. I also previously served as a Teaching Artist at <a href="https://www.midoriandfriends.org/" target="_blank" rel="noopener noreferrer">Midori &amp; Friends</a> and as a Teaching Fellow at the Mannes School of Music.
                 </p>
                 <p>
-                    There is an interview for all new students before lessons begin. Anyone interested in joining the studio may schedule an interview at no charge by <a href="mailto:hello@rishimirchandani.com">emailing hello@rishimirchandani.com</a>.
+                    Anyone interested in joining the studio may schedule an interview at no charge by emailing <a href="mailto:hello@rishimirchandani.com">hello@rishimirchandani.com</a>.
                 </p>
             </div>
 
