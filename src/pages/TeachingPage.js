@@ -114,7 +114,7 @@ function Teaching() {
 function TeachingPage() {
     return (
         <div className="TeachingPage">
-            <Wide src="/rm_blue2.png" title="Teaching" offset={30} credit="Photo: Titilayo Ayangade" />
+            <Wide src="/Laia%20lesson%20photo.png" title="Teaching" offset={30} />
             <Teaching />
         </div>
     );
