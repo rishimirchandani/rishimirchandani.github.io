@@ -107,7 +107,7 @@ function Teaching() {
                                     {quote.text.split(/\n\s*\n/).map((paragraph, index) => (
                                         <p key={index}>{paragraph}</p>
                                     ))}
-                                    <footer>{quote.name}</footer>
+                                    <footer>- {quote.name}</footer>
                                 </blockquote>
                             ))}
                         </div>
