@@ -66,7 +66,7 @@ function Teaching() {
                     Rishi has taught masterclasses as a guest artist at the Carnegie Mellon Preparatory School of Music. He also previously served as a Teaching Artist at <a href="https://www.midoriandfriends.org/" target="_blank" rel="noopener noreferrer">Midori &amp; Friends</a> and as a Teaching Fellow at the <a href="https://www.newschool.edu/mannes/" target="_blank" rel="noopener noreferrer">Mannes School of Music</a>.
                 </p>
                 <p>
-                    Anyone interested in taking private lessons may schedule an interview at no charge by emailing <a href="mailto:hello@rishimirchandani.com">hello@rishimirchandani.com</a>.
+                    Rishi is currently accepting new private students. Interested students or parents may schedule an interview at no charge by emailing <a href="mailto:hello@rishimirchandani.com">hello@rishimirchandani.com</a>.
                 </p>
             </div>
 
